@@ -1,3 +1,4 @@
+
 import React from "react";
 
 export default function App() {
@@ -105,15 +106,17 @@ export default function App() {
         </ul>
       </section>
 
-      {/* REPORT SECTION */}
-      <section id="report" className="py-20 px-6">
-        <h3 className="text-4xl font-bold text-center text-[#3B82F6]">Report Cybercrime</h3>
-        <p className="text-center text-gray-300 mt-3">If you're a victim or found a cyber threat, report immediately.</p>
+      
+      <section id="report" className="py-20 px-6 flex flex-col items-center">
+        <div className="bg-[#111827] border border-[#1E3A8A] p-8 rounded-xl w-full max-w-3xl text-center shadow-lg">
+          <h3 className="text-4xl font-extrabold text-[#3B82F6]">Report Cybercrime</h3>
+          <p className="text-gray-300 mt-3 font-semibold text-lg">If you're a victim or found a cyber threat, report immediately.</p>
 
-        <div className="flex justify-center mt-6">
-          <a href="https://docs.google.com/forms/d/e/1FAIpQLSffrJlQmCSWY9kTphrt7s8_g9S_JX1701dtaqINVrcJlW97ug/viewform?usp=header" className="px-6 py-3 bg-[#2563EB] text-white font-semibold rounded-lg hover:bg-[#1E40AF] transition">
-            Report via Email
-          </a>
+          <div className="flex justify-center mt-6">
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLSffrJlQmCSWY9kTphrt7s8_g9S_JX1701dtaqINVrcJlW97ug/viewform?usp=header" className="px-8 py-3 bg-[#2563EB] text-white font-bold rounded-lg hover:bg-[#1E40AF] transition text-lg">
+              Report via Email
+            </a>
+          </div>
         </div>
       </section>
 
